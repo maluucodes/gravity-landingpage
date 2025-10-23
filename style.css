@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Butcherman&family=Road+Rage&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Road Rage", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+body {
+    background-image: url(./images/fundo.jpg);
+}
+
+img {
+    height: 225px;
+    border-radius: 7px;
+}
+
+.container {
+    max-width: 1366px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+header {
+    padding: 20px 0;
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 7px;
+    padding: 20px;
+}
+
+header nav li {
+    display:inline;
+    margin-right: 20px;
+    font-size: 25px;
+}
+section .container {
+    display: block;
+    background-color: #f7e198;
+    border-radius: 7px;
+    padding: 30px;
+}
+
+#Contact .container {
+    display:flex;
+    justify-content: center;
+    background-color: transparent;
+}
+
+.formulario h2 {
+    margin-left: 0;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+.formulario {
+    display: block;
+}
+
+h1, a, h4 {
+    font-family: "Butcherman", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(83, 44, 26);
+}
+
+h2 {
+    margin-bottom: 10px;
+    margin-left: 128px;
+    font-size: 50px;
+}
+
+
+section {
+    margin: 50px;
+}
+
+.itens {
+    display:flex;
+    justify-content: space-around;
+}
+
+section p, h4 {
+    width: 400px;
+    font-size: 25px;
+}
+
+form input,
+form textarea,
+form button {
+    display: block;
+    width: 400px;
+    height: 50px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 4px solid rgb(83, 44, 26);
+    background-color: #f7e198;
+    font-size: 30px;
+    outline: none;
+}
+
+form textarea {
+    resize: none;
+    height: 300px;
+}
+
+form button {
+    height: 60px;
+}
+
+input::placeholder {
+    color:rgb(83, 44, 26);
+}
+
+textarea::placeholder {
+    color:rgb(83, 44, 26);
+}
+
+input:hover,
+textarea:hover,
+a:hover {
+    color: #986ec0;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(122, 76, 55);
+    color:#f7e198;
+    cursor: pointer;
+}
+
+footer{
+    background-color: rgb(83, 44, 26);
+}
+
+footer p {
+    display:flex;
+    justify-content: center;
+    color:rgb(122, 76, 55);
+    align-items: center;
+    height: 40px;
+}
+
